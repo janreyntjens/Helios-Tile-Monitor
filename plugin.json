@@ -1,0 +1,21 @@
+{
+  "id": "helios-tile-monitor",
+  "name": "Helios Tile Monitor",
+  "version": "1.0.3",
+  "description": "Monitor LED modules count in real time / Main and Backup status - Megapixel Helios",
+  "type": "web_server",
+  "icon": "logo.ico",
+  "launch": {
+    "command": ["npm", "start"],
+    "cwd": "."
+  },
+  "display": {
+    "mode": "web",
+    "port": 3111,
+    "url": "http://localhost:3111"
+  },
+  "multiviewer": {
+    "min_version": "1.0.6",
+    "tile_label": "Helios Tile Monitor"
+  }
+}
