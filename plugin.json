@@ -14,8 +14,13 @@
     "port": 3111,
     "url": "http://localhost:3111"
   },
+  "bundle": {
+    "build_command": ["npm", "run", "build:exe"],
+    "output_exe_glob": "dist/helios-monitor-*.exe"
+  },
   "multiviewer": {
     "min_version": "1.0.6",
     "tile_label": "Helios Tile Monitor"
   }
 }
+
